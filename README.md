@@ -116,7 +116,7 @@ Designed with a high-contrast, flat **Orange & Black / Orange & White** aestheti
    ```yaml
    services:
      fitness-tracker:
-       image: ghcr.io/DenZen1988/rb-fitness-tracker:latest
+       image: ghcr.io/denzen1988/rb-fitness-tracker:latest
        container_name: fitness-tracker
        restart: unless-stopped
        env_file:
