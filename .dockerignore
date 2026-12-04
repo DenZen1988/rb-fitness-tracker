@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+data
+ft.conf
+.env
+__pycache__
+*.pyc
+.DS_Store

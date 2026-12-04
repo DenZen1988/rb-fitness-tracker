@@ -1,0 +1,40 @@
+/* DARK THEME: Carbon Black & Vibrant Orange */
+:root,
+[data-theme="dark"] {
+  --bg-body: #09090b;
+  --bg-surface: #121215;
+  --bg-surface-alt: #1f1f24;
+  --bg-input: #09090b;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --border-color: #27272a;
+  --accent: #f97316;
+  --accent-hover: #ea580c;
+  --accent-soft: rgba(249, 115, 22, 0.16);
+  --accent-mid: rgba(249, 115, 22, 0.45);
+  --accent-text: #09090b;
+  --danger: #ef4444;
+  --danger-hover: #dc2626;
+  --warning: #fb923c;
+  --shadow: none; /* Pure flat look */
+}
+
+/* BRIGHT THEME: Crisp White & Vibrant Orange */
+[data-theme="light"] {
+  --bg-body: #f4f4f5;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #f4f4f5;
+  --bg-input: #fafafa;
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --border-color: #e4e4e7;
+  --accent: #ea580c;
+  --accent-hover: #c2410c;
+  --accent-soft: rgba(234, 88, 12, 0.12);
+  --accent-mid: rgba(234, 88, 12, 0.38);
+  --accent-text: #ffffff;
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+  --warning: #ea580c;
+  --shadow: none; /* Pure flat look */
+}

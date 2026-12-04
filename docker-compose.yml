@@ -1,0 +1,12 @@
+services:
+  fitness-tracker:
+    build: .
+    container_name: fitness-tracker
+    restart: unless-stopped
+    env_file:
+      - ft.conf
+    ports:
+      - "${PORT:-8000}:${PORT:-8000}"
+    volumes:
+      - ./data:/app/data
+      - ./ft.conf:/app/ft.conf:ro

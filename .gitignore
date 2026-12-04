@@ -1,0 +1,15 @@
+# Local database & backups
+data/
+*.db
+*.sqlite3
+
+# Local secrets & config
+ft.conf
+.env
+
+# Python & OS files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store

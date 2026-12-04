@@ -1,0 +1,5 @@
+APP_NAME=FitnessTracker
+SECRET_KEY=ChangeThisToAStrongSecretKey
+ACCESS_TOKEN_EXPIRE_MINUTES=10080
+DATABASE_URL=sqlite:///./data/fitness_tracker.db
+ALLOW_REGISTRATION=false
