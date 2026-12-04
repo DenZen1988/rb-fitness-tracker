@@ -817,3 +817,139 @@ textarea:focus {
   height: 13px;
   stroke: #eab308;
 }
+
+/* =========================================================
+   MOBILE-FIRST RESPONSIVE & iOS PWA SAFE AREAS
+   ========================================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Respect iPhone notch / Dynamic Island & Home Indicator */
+.topbar, header {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+
+.main-content {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+/* Prevent iOS Safari from zooming in when tapping inputs */
+input, select, textarea {
+  font-size: 16px !important;
+  max-width: 100%;
+}
+
+/* Responsive Navigation Bar */
+.navbar {
+  display: flex;
+  gap: 0.35rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 0.5rem 0.75rem;
+}
+
+.navbar::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-btn {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0.45rem 0.75rem;
+  white-space: nowrap;
+}
+
+/* Mobile Breakpoint (iPhone Portrait & Narrow Screens) */
+@media (max-width: 640px) {
+  .card {
+    padding: 1rem;
+    margin-bottom: 0.85rem;
+    border-radius: 10px;
+  }
+
+  /* Stack 2-column form grids vertically */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr !important;
+    gap: 0.65rem;
+  }
+
+  /* 2-column compact KPI cards instead of squeezing 4 across */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.65rem;
+  }
+
+  /* Prevent list items and flex rows from overflowing */
+  .list-item {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .list-item-info {
+    min-width: 0;
+    flex: 1 1 70%;
+    word-break: break-word;
+  }
+
+  /* Full-width primary action buttons on mobile */
+  .btn-block {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  /* Fixed bottom tab bar on mobile for one-handed thumb reach */
+  .navbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: var(--bg-card, #141414);
+    border-top: 1px solid var(--border-color, #2a2a2a);
+    padding: 0.4rem 0.5rem calc(0.4rem + env(safe-area-inset-bottom));
+    justify-content: space-between;
+  }
+
+  .nav-btn {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    padding: 0.35rem 0.45rem;
+    font-size: 0.7rem;
+  }
+
+  .nav-btn .icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* Keep tables scrollable horizontally without breaking page width */
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
